@@ -1,0 +1,5 @@
+node_modules/
+.env
+tareas.sql
+.DS_Store
+.vscode/
